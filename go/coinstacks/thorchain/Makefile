@@ -1,4 +1,4 @@
-IMAGE=quay.io/goswagger/swagger:v0.30.5
+IMAGE=quay.io/goswagger/swagger:v0.31.0
 USER=$(shell id -u):$(shell id -g)
 ROOTDIR=$(shell git rev-parse --show-toplevel)/go
 
